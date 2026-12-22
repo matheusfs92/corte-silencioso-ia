@@ -1,6 +1,6 @@
 {
   "nome": "Corte Silencioso IA",
-  "descricao": "A vaga some antes da demissão aparecer. Casos de congelamento de contratação e não reposição ligados a IA, com fonte e ressalva.",
+  "descricao": "A vaga some antes da demissão aparecer; onde a vaga nasce mostra nichos para se readequar.",
   "atualizado_em": "2026-12-22",
   "contagem": {
     "confirmado": 6,
@@ -11,12 +11,14 @@
   "endpoints": {
     "casos": "api/casos.json",
     "topicos": "api/topicos.json",
-    "fontes": "api/fontes.json"
+    "fontes": "api/fontes.json",
+    "nichos": "api/nichos.json"
   },
   "regras": [
     "Saldo de quadro não é demissão contada",
     "Alegação não é fato",
     "Número não informado nunca é estimado",
-    "Caso global é referência, separado do Brasil"
+    "Caso global é referência, separado do Brasil",
+    "Nicho crescendo não garante cliente nem renda"
   ]
 }
