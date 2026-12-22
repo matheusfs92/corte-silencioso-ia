@@ -1,0 +1,84 @@
+{
+  "atualizado_em": "2026-12-22",
+  "titulo": "Onde a vaga nasce",
+  "descricao": "Nove nichos para se readequar com manhã livre e pouco dinheiro; crescimento não garante cliente nem renda.",
+  "pagina": "onde-vaga-nasce.html",
+  "nichos": [
+    {
+      "ordem": 1,
+      "titulo": "Sites, catálogos e vídeos para comércio local",
+      "resumo": "Página no celular, botão de WhatsApp, preços e vídeo curto para lojas de São Leopoldo.",
+      "por_que_cabe": "Quase zero para começar; visita e produção pela manhã.",
+      "primeiro_passo": "Falar com 10 negócios antes de gastar com anúncio."
+    },
+    {
+      "ordem": 2,
+      "titulo": "Reparos e ajustes de roupa",
+      "resumo": "Barra, ajuste, zíper, conserto e peça sob encomenda, sem produzir estoque parado.",
+      "por_que_cabe": "Trabalho em casa pela manhã e pouco tecido parado.",
+      "primeiro_passo": "Começar por serviço simples, com sinal de entrada."
+    },
+    {
+      "ordem": 3,
+      "titulo": "Manutenção predial e elétrica básica",
+      "resumo": "Pequenos reparos e manutenção preventiva; serviço elétrico exige formação e segurança.",
+      "por_que_cabe": "Ofício de médio prazo, com ferramenta comprada aos poucos.",
+      "primeiro_passo": "Curso matutino antes de mexer com eletricidade."
+    },
+    {
+      "ordem": 4,
+      "titulo": "Pet pela manhã",
+      "resumo": "Passeio, visita, comida e cuidado perto de casa.",
+      "por_que_cabe": "Pouco custo e horário compatível com quem trabalha à noite.",
+      "primeiro_passo": "Distância curta, ficha do animal e chave controlada."
+    },
+    {
+      "ordem": 5,
+      "titulo": "Cuidador e acompanhante de idosos",
+      "resumo": "Companhia, caminhada e acompanhamento pela manhã, com demanda crescente.",
+      "por_que_cabe": "Precisa de curso e primeiros socorros; salário inicial baixo.",
+      "primeiro_passo": "Tratar como plano B ou complemento, sem procedimento de enfermagem."
+    },
+    {
+      "ordem": 6,
+      "titulo": "Conteúdo: onde a vaga nasce",
+      "resumo": "Mostrar saída prática: nichos que contratam, reparo, cuidado e serviço local.",
+      "por_que_cabe": "Usa dado local e fonte, não só notícia ruim.",
+      "primeiro_passo": "Um conteúdo de corte, um de nicho e um de teste real por mês."
+    },
+    {
+      "ordem": 7,
+      "titulo": "Logística qualificada",
+      "resumo": "Conferência, inventário, expedição e organização de estoque.",
+      "por_que_cabe": "Aproveita experiência e ajuda a subir de função.",
+      "primeiro_passo": "Evitar segundo emprego pesado de manhã e proteger o sono."
+    },
+    {
+      "ordem": 8,
+      "titulo": "Adaptação climática residencial",
+      "resumo": "Prevenção para chuva, falta de luz e falta de água, começando por serviço seguro de solo.",
+      "por_que_cabe": "Procura cresce com eventos extremos.",
+      "primeiro_passo": "Altura, telhado e eletricidade só com formação."
+    },
+    {
+      "ordem": 9,
+      "titulo": "Data center, climatização e cabeamento",
+      "resumo": "Elétrica, refrigeração e rede para operação técnica.",
+      "por_que_cabe": "Plano de 12 a 36 meses, não renda rápida.",
+      "primeiro_passo": "Confirmar turno e formação antes de investir."
+    }
+  ],
+  "plano_30_dias": [
+    "Semana 1: escolher comércio local digital + reparo de roupa",
+    "Semana 2: falar com 10 negócios e 10 possíveis clientes",
+    "Semana 3: fechar e entregar um serviço pequeno",
+    "Semana 4: publicar corte silencioso, nicho que cresce e teste real"
+  ],
+  "evitar_agora": [
+    "Delivery próprio de comida à noite",
+    "Loja com estoque grande",
+    "Agência genérica de IA",
+    "Motorista de aplicativo de manhã",
+    "Curso caro sem turma de manhã"
+  ]
+}
