@@ -1,0 +1,156 @@
+{
+  "atualizado_em": "2026-12-22",
+  "regra": "Saldo de quadro não é contagem de demitidos. Recortes diferentes não se somam. Número não informado nunca é estimado.",
+  "contagem": {
+    "confirmado": 6,
+    "alegacao": 5,
+    "global": 5,
+    "monitoramento": 2
+  },
+  "casos": [
+    {
+      "tipo": "confirmado",
+      "empresa": "Santander Brasil",
+      "local": "Nacional",
+      "resumo": "Quadro de 51.747 (set/2025) para 45.782 (set/2026): −5.965 em 12 meses, sem anúncio de demissão em massa. Executiva ligou a redução à automação e à estratégia de usar mais IA.",
+      "ressalva": "Saldo de quadro, não contagem de demitidos. Recortes diferentes não se somam.",
+      "fonte": "https://investidoresbrasil.com.br/crise-economica-demissoes-inter-itau-bv/"
+    },
+    {
+      "tipo": "confirmado",
+      "empresa": "Bradesco",
+      "local": "Nacional",
+      "resumo": "−2.448 postos em 12 meses até jun/2026 e 324 agências fechadas. Banco nega programa de demissões e atribui à digitalização; assistente BIA resolveu 87% das interações sem humano no semestre, segundo o banco.",
+      "ressalva": "Causa mista (agência e digital), não cada posto cortado pela IA.",
+      "fonte": "https://contrafcut.com.br/noticias/bradesco-lucra-r-13-9-bilhoes-no-semestre-mas-segue-demitindo-e-fechando-agencias/"
+    },
+    {
+      "tipo": "confirmado",
+      "empresa": "Itaú Unibanco",
+      "local": "Nacional",
+      "resumo": "Análise do Dieese: −3.259 postos e −334 agências em 12 meses até o 3º trimestre de 2026. Sindicato relata mais de 700 iniciativas de IA generativa.",
+      "ressalva": "Janelas diferentes de outros recortes não se somam; não prova que cada posto saiu por IA.",
+      "fonte": "https://www.sintrafgv.com.br/lucros-crescem-mas-itau-bradesco-e-santander-ainda-fecham-agencias-e-demitem-bancarios/"
+    },
+    {
+      "tipo": "confirmado",
+      "empresa": "Magazine Luiza",
+      "local": "Nacional",
+      "resumo": "CEO disse em out/2026 que a engenharia, com cerca de 2 mil profissionais, não deve crescer “por um bom tempo”, com a demanda por contratações caindo no contexto de adoção de IA.",
+      "ressalva": "Não é demissão anunciada: é a vaga que não abre.",
+      "fonte": "https://www.spacemoney.com.br/tecnologia/adocao-de-ia-nas-empresas-esbarra-na-resistencia/"
+    },
+    {
+      "tipo": "confirmado",
+      "empresa": "Nubank",
+      "local": "Nacional",
+      "resumo": "Pouco mais de 30 demitidos da investigação de fraudes em nov/2026, após IA reduzir a fila de queixas de golpes em 80%, segundo relatos. Banco chamou de reestruturação.",
+      "ressalva": "Número exato não confirmado pela empresa.",
+      "fonte": "https://tecnoblog.net/noticias/nubank-demite-funcionarios-apos-ia-reduzir-fila-de-fraudes/"
+    },
+    {
+      "tipo": "confirmado",
+      "empresa": "Atendimento/SAC (setor)",
+      "local": "Brasil",
+      "resumo": "Seis ocupações de teleatendimento: saldo de −11.069 vínculos de jan a ago/2026, com admissões caindo 9,5% — retração maior nas contratações, padrão de corte silencioso.",
+      "ressalva": "O dado não isola quanto é IA.",
+      "fonte": "https://www.guairanews.com/2026/12/09/novo-sac-atendimento-humano-empregos-formais/"
+    },
+    {
+      "tipo": "alegacao",
+      "empresa": "Itaú EMP+",
+      "local": "São Paulo/SP",
+      "resumo": "Sindicato relata 123 demitidos em nov/2026 de área substituída por conta digital com IA, de 564 afetados.",
+      "ressalva": "Sem confirmação de que a IA causou todos os desligamentos; banco não confirmou números.",
+      "fonte": "https://www.feebpr.org.br/noticias/itau-inter-e-bv-cortam-cerca-de-600-empregos-em-novembro"
+    },
+    {
+      "tipo": "alegacao",
+      "empresa": "Banco Inter",
+      "local": "Belo Horizonte/MG",
+      "resumo": "Sindicato informou mais de 200 desligamentos em nov/2026, principalmente tecnologia, após lucro recorde.",
+      "ressalva": "Sem prova pública de causa IA; empresa não confirmou número.",
+      "fonte": "https://www.feebpr.org.br/noticias/itau-inter-e-bv-cortam-cerca-de-600-empregos-em-novembro"
+    },
+    {
+      "tipo": "alegacao",
+      "empresa": "Banco BV",
+      "local": "São Paulo/SP",
+      "resumo": "Sindicato relata 275 demitidos em nov/2026, em processo associado a avanços tecnológicos.",
+      "ressalva": "Sem confirmação da empresa nem vínculo direto comprovado com IA.",
+      "fonte": "https://www.theinsider.com.br/economia/quase-600-demissoes-no-bv-itau-e-inter-onda-de-cortes-acende-alerta-entre-bancar"
+    },
+    {
+      "tipo": "alegacao",
+      "empresa": "Mercado Livre",
+      "local": "Brasil",
+      "resumo": "38 demitidos no Brasil em jan/2026, sobretudo UX writers. Empresa confirmou os 38, mas não confirmou substituição por IA.",
+      "ressalva": "Ligação com IA veio da imprensa e de funcionários anônimos.",
+      "fonte": "https://mercadoeconsumo.com.br/13/01/2026/economia/mercado-livre-demite-119-pessoas-na-america-latina-sendo-38-no-brasil-apos-avanco-da-ia/"
+    },
+    {
+      "tipo": "alegacao",
+      "empresa": "Stone",
+      "local": "Nacional",
+      "resumo": "Cerca de 370 desligados em mar/2026 segundo sindicato. Ex-funcionários citaram avanço da IA; empresa falou em simplificação e eficiência.",
+      "ressalva": "Empresa não comentou o papel da IA.",
+      "fonte": "http://galeriatech.com/materias/layoffs-na-tecnologia-em-2026-por-que-as-big-techs-cortam-empregos-enqua-88c2a4ca/"
+    },
+    {
+      "tipo": "global",
+      "empresa": "Klarna",
+      "local": "Suécia (referência)",
+      "resumo": "Quadro de 5.527 (fim de 2022) para 2.831 (fim de 2025), queda de cerca de 49%, por congelamento de contratações, saídas naturais e menos terceirizados. Receita por funcionário de US$ 344 mil para US$ 1,24 milhão.",
+      "ressalva": "Não significa 2.696 demitidos pela IA. Em 2025 a empresa voltou a recrutar atendentes humanos.",
+      "fonte": "https://imasters.com.br/cases/klarna-assistente-de-ia"
+    },
+    {
+      "tipo": "global",
+      "empresa": "Shopify",
+      "local": "Global (referência)",
+      "resumo": "CEO determinou em abr/2025: antes de pedir mais quadro, a equipe precisa provar que a IA não consegue fazer o trabalho.",
+      "ressalva": "Barreira à abertura de vagas, não congelamento absoluto. Sem número de vagas negadas.",
+      "fonte": "https://www.techspot.com/news/107458-shopify-ceo-tells-managers-justify-new-hires-proving.html"
+    },
+    {
+      "tipo": "global",
+      "empresa": "Duolingo",
+      "local": "Global (referência)",
+      "resumo": "Cortou cerca de 10% dos terceirizados no início de 2024 e anunciou parar de usar terceirizado no que a IA faz; vaga nova só quando não der para automatizar mais.",
+      "ressalva": "Percentual é de terceirizados, sem número absoluto divulgado.",
+      "fonte": "https://yourstory.com/2025/04/duolingo-to-stop-hiring-contractors-for-work-ai-can-do"
+    },
+    {
+      "tipo": "global",
+      "empresa": "IBM",
+      "local": "Global (referência)",
+      "resumo": "CEO estimou em 2023 que até 30% de cerca de 26 mil funções sem contato com cliente poderiam ser substituídas por IA/automação em cinco anos, com pausa seletiva e não reposição.",
+      "ressalva": "Projeção de cinco anos, não anúncio de 7.800 demissões.",
+      "fonte": "https://techxplore.com/news/2023-05-ibm-hiring-jobs-ai.html"
+    },
+    {
+      "tipo": "global",
+      "empresa": "Salesforce",
+      "local": "Global (referência)",
+      "resumo": "CEO afirmou ter reduzido o suporte de cerca de 9 mil para 5 mil pessoas, com agentes de IA conduzindo cerca de metade das conversas e vagas não repostas.",
+      "ressalva": "Declaração em podcast, sem separar demissão, transferência e não reposição.",
+      "fonte": "https://tollbit.theregister.com/software/2025/09/02/salesforce-sacrifices-4000-support-jobs-on-the-altar-of-ai/1106354"
+    },
+    {
+      "tipo": "monitoramento",
+      "empresa": "Telecom (Vivo, Claro, TIM)",
+      "local": "Brasil",
+      "resumo": "IA forte no atendimento, mas sem corte de quadro brasileiro confirmado e atribuído a IA até aqui.",
+      "ressalva": "Corte atribuído a IA da Telefónica é na Alemanha, não no Brasil.",
+      "fonte": "https://www.minhaoperadora.com.br/2026/11/tim-usa-ia-no-atendimento-e-corta-86-do-tempo-de-resolucao.html"
+    },
+    {
+      "tipo": "monitoramento",
+      "empresa": "Grupo Mateus",
+      "local": "MA, PA, PI, CE, SE, BA",
+      "resumo": "Saldo de −6.673 funcionários entre dez/2025 e mar/2026 em reestruturação de custos.",
+      "ressalva": "Sem confirmação oficial de ligação com IA. Não atribuir.",
+      "fonte": "https://maringafm.com.br/noticia/gigante-dos-supermercados-fecha-28-lojas-e-demite-mais-de-6-6-mil-funcionarios"
+    }
+  ]
+}
