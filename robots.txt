@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matheusfs92.github.io/corte-silencioso-ia/sitemap.xml
