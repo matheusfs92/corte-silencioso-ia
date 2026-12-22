@@ -1,0 +1,44 @@
+{
+  "topicos": [
+    {
+      "n": 1,
+      "titulo": "Corte silencioso no Brasil",
+      "pagina": "index.html"
+    },
+    {
+      "n": 2,
+      "titulo": "Quem sofre primeiro",
+      "pagina": "quem-sofre.html"
+    },
+    {
+      "n": 3,
+      "titulo": "Sinais na sua empresa",
+      "pagina": "sinais.html"
+    },
+    {
+      "n": 4,
+      "titulo": "Setores mais expostos",
+      "pagina": "setores.html"
+    },
+    {
+      "n": 5,
+      "titulo": "Setores mais protegidos",
+      "pagina": "setores.html"
+    },
+    {
+      "n": 6,
+      "titulo": "Como se preparar",
+      "pagina": "preparar.html"
+    },
+    {
+      "n": 7,
+      "titulo": "Vídeo curto",
+      "pagina": "conteudo.html"
+    },
+    {
+      "n": 8,
+      "titulo": "Acompanhar empresas congelando vagas por IA",
+      "pagina": "acompanhar.html"
+    }
+  ]
+}
