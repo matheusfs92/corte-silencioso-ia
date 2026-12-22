@@ -39,6 +39,11 @@
       "n": 8,
       "titulo": "Acompanhar empresas congelando vagas por IA",
       "pagina": "acompanhar.html"
+    },
+    {
+      "n": 9,
+      "titulo": "Onde a vaga nasce",
+      "pagina": "onde-vaga-nasce.html"
     }
   ]
 }
