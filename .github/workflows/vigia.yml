@@ -1,0 +1,30 @@
+name: Vigia corte silencioso
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 09:00 America/Sao_Paulo
+    - cron: "0 18 * * *"   # reserva 15:00
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rodar vigia
+        run: python3 vigia.py | tee rodada.txt
+      - name: Guardar estado e alertas
+        run: |
+          git config user.name "vigia-corte-silencioso"
+          git config user.email "vigia@users.noreply.github.com"
+          git add vigia/estado.json vigia/alertas.md || true
+          git diff --cached --quiet || git commit -m "vigia: rodada $(date -u +%F)"
+          git push || true
+      - name: Abrir issue se houver sinal novo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "^NOVO:" rodada.txt; then
+            gh issue create --title "Sinal novo de corte silencioso $(date -u +%F)" --body-file vigia/alertas.md || true
+          fi
