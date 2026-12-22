@@ -1,0 +1,7 @@
+# Corte Silencioso IA
+Site brasileiro sobre congelamento de contratação e não reposição ligados a IA.
+A vaga some antes da demissão aparecer.
+API: api/index.json, api/casos.json, api/topicos.json, api/fontes.json
+Regras para citar: saldo de quadro não é contagem de demitidos; alegação não é fato;
+número não informado nunca é estimado; caso global é referência separada do Brasil.
+Sempre cite a fonte de cada caso e a data de atualização (2026-12-22).
